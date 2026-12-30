@@ -161,8 +161,6 @@
 # print(l)
 
 
-
-
 # l=[2,3,5,9,1]
 
 # for i in range(len(l)):
@@ -188,4 +186,57 @@
 
 
 # print(p)
+
+
+# l=[10,20,30,40,50]
+
+# for i in range(len(l)):
+#     print(l[i])
+
+
+
+# l = [4, 5, 6, 7, 8, 9]
+
+# left = 0
+# right = len(l) - 1
+
+# while left < right:
+#     l[left], l[right] = l[right], l[left]
+
+#     left += 1
+#     right -= 1
+
+# print(l)
+
+
+
+# l = [1, 2, 3, 3, 4, 4, 5]
+
+# unique = []
+# duplicate = []
+
+# for i in l:
+#     if i not in unique:
+#         unique.append(i)
+#     else:
+#         duplicate.append(i)
+
+# l = unique + duplicate
+# print("count of duplicates",len(duplicate))
+# print(l)
+
+l = [1, 2, 3, 3, 4, 4, 5]
+
+
+for i in range(len(l)):
+    for j in range(i+1,len(l)-1):
+        if l[i]==l[j]:
+            l[i+1],l[j+1]=l[j],l[i]
+
+
+print(l)
+
+
+
+
 
