@@ -225,18 +225,95 @@
 # print("count of duplicates",len(duplicate))
 # print(l)
 
-l = [1, 2, 3, 3, 4, 4, 5]
+# l = [1, 2, 3, 3, 4, 4, 5]
 
 
-for i in range(len(l)):
-    for j in range(i+1,len(l)-1):
-        if l[i]==l[j]:
-            l[i+1],l[j+1]=l[j],l[i]
+# for i in range(len(l)):
+#     for j in range(i+1,len(l)-1):
+#         if l[i]==l[j]:
+#             l[i+1],l[j+1]=l[j],l[i]
 
 
-print(l)
+# print(l)
+
+# s = input("Enter a string: ")
+# i = 0
+# j = len(s)-1
+# while i < j:
+#     if s[i] != s[j]:
+#         print("Not Palindrome")
+#         break
+#     i += 1
+#     j -= 1
+# else:
+#     print("Palindrome")
+
+
+# s = input("Enter a string: ")
+# rev=""
+# for i in rev:
+#     rev=i+rev
+# if s==rev:
+#     print("palindrome")
+# else:
+#     print("not palindrome")
+
+
+# s = input("Enter a string: ")
+
+# count_num = 0
+# count_alpha = 0
+# count_special=0
+# for i in s:
+#     if i.isdigit():
+#         count_num += 1
+#     elif i.isalpha():
+#         count_alpha += 1
+#     else:
+#         print("enetr only alpha num ")
+    
+  
+    
+    
+    
+
+# print("Alphabets:", count_alpha)
+# print("Numbers:", count_num)
+
+# l1=[1,2,3,4,5,6]
+# l2=[1,2,4,6,7]
+# l3=[]
+
+# for i in l1:
+#     for j in l2:
+#         if i==j:
+#             l3.append(i)
+
+# print(l3)
+
+
+# st=input("enetr string : ")
+# v=['a','e','i','o','u','A','E','I','O','U']
+# new=""
+# for i in st:
+#     if i in v:
+#         new=new+'*'
+#     else:
+#         new=new+i
+
+# print(new)
 
 
 
 
+st=input("enetr string : ")
+v=['a','e','i','o','u','A','E','I','O','U']
+new=""
+for i in st:
+    if i in v:
+        pass
+    else:
+        new=new+i
+
+print(new)
 
