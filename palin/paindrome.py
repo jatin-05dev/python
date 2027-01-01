@@ -317,3 +317,27 @@ for i in st:
 
 print(new)
 
+
+
+st=input("enetr string : ")
+v=['a','e','i','o','u','A','E','I','O','U']
+new=""
+for i in st:
+    if i in v:
+        pass
+    else:
+        new=new+i
+
+print(new)
+
+st=input("enetr string : ")
+v=['a','e','i','o','u','A','E','I','O','U']
+new=""
+for i in st:
+    if i in v:
+        pass
+    else:
+        new=new+i
+
+print(new)
+
